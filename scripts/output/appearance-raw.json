@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "appearance_001",
+    "value": "얼굴",
+    "description": "눈, 코, 입이 있는 머리의 앞쪽 부분."
+  },
+  {
+    "id": "appearance_002",
+    "value": "얼굴색",
+    "description": "얼굴에 나타나는 표정이나 기분 또는 몸의 상태."
+  },
+  {
+    "id": "appearance_003",
+    "value": "얼굴형",
+    "description": "얼굴의 생긴 모양."
+  },
+  {
+    "id": "appearance_004",
+    "value": "얼굴값",
+    "description": "얼굴에 어울리는 말과 행동."
+  },
+  {
+    "id": "appearance_005",
+    "value": "얼굴빛",
+    "description": "얼굴에 나타나는 표정이나 기분 또는 몸의 상태."
+  },
+  {
+    "id": "appearance_006",
+    "value": "민얼굴",
+    "description": "화장을 하지 않은 얼굴."
+  },
+  {
+    "id": "appearance_007",
+    "value": "눈",
+    "description": "사람이나 동물의 얼굴에 있으며 빛의 자극을 받아 물체를 볼 수 있는 감각 기관."
+  },
+  {
+    "id": "appearance_008",
+    "value": "눈물",
+    "description": "사람이나 동물의 눈에서 흘러나오는 맑은 액체."
+  },
+  {
+    "id": "appearance_009",
+    "value": "눈병",
+    "description": "눈에 생기는 병."
+  },
+  {
+    "id": "appearance_010",
+    "value": "눈가",
+    "description": "눈의 주변."
+  },
+  {
+    "id": "appearance_011",
+    "value": "눈곱",
+    "description": "눈에서 나오는 끈끈한 액체. 또는 그것이 말라붙은 것."
+  },
+  {
+    "id": "appearance_012",
+    "value": "눈길",
+    "description": "눈으로 보는 방향."
+  },
+  {
+    "id": "appearance_013",
+    "value": "눈까풀",
+    "description": "눈을 감을 때 눈알을 덮는 피부."
+  },
+  {
+    "id": "appearance_014",
+    "value": "눈깔",
+    "description": "(속된 말로) 눈알."
+  },
+  {
+    "id": "appearance_015",
+    "value": "눈꼬리",
+    "description": "귀 쪽을 향해 가늘게 좁혀진 눈의 가장자리."
+  },
+  {
+    "id": "appearance_016",
+    "value": "눈꽃",
+    "description": "(비유적으로) 꽃이 핀 것처럼 나뭇가지 위에 쌓인 눈."
+  },
+  {
+    "id": "appearance_017",
+    "value": "눈동자",
+    "description": "눈알 한가운데에 있는 검은 부분."
+  },
+  {
+    "id": "appearance_018",
+    "value": "눈보라",
+    "description": "바람과 함께 한쪽으로 세차게 날리는 눈."
+  },
+  {
+    "id": "appearance_019",
+    "value": "눈부시다",
+    "description": "눈을 뜰 수 없을 만큼 빛이 매우 환하고 강하다."
+  },
+  {
+    "id": "appearance_020",
+    "value": "눈비",
+    "description": "눈과 비. 또는 눈과 비가 섞여 내리는 것."
+  },
+  {
+    "id": "appearance_021",
+    "value": "눈빛",
+    "description": "눈에 나타나는 감정."
+  },
+  {
+    "id": "appearance_022",
+    "value": "눈사람",
+    "description": "눈을 뭉쳐서 사람 모양으로 만든 것."
+  },
+  {
+    "id": "appearance_023",
+    "value": "눈송이",
+    "description": "꽃처럼 둥글게 뭉쳐서 내리는 눈의 덩어리."
+  },
+  {
+    "id": "appearance_024",
+    "value": "눈싸움",
+    "description": "서로 눈을 마주 보며 깜박이지 않고 오래 견디기를 겨루는 일."
+  },
+  {
+    "id": "appearance_025",
+    "value": "눈썰매",
+    "description": "눈 위에서 타거나 물건을 싣고 끄는 기구."
+  },
+  {
+    "id": "appearance_026",
+    "value": "눈썰매장",
+    "description": "눈 위에서 썰매를 탈 수 있도록 시설을 갖춘 곳."
+  },
+  {
+    "id": "appearance_027",
+    "value": "눈썹",
+    "description": "눈 위나 눈의 가장 자리를 따라 난 털."
+  },
+  {
+    "id": "appearance_028",
+    "value": "눈썹연필",
+    "description": "눈썹의 모양을 그리고 색을 진하게 하는 데 쓰는 연필 모양의 화장품."
+  },
+  {
+    "id": "appearance_029",
+    "value": "눈앞",
+    "description": "눈에 바로 보이는 곳."
+  },
+  {
+    "id": "appearance_030",
+    "value": "눈약",
+    "description": "눈병을 낫게 하기 위해 쓰는 약."
+  },
+  {
+    "id": "appearance_031",
+    "value": "눈치",
+    "description": "상대가 말하지 않아도 그 사람의 마음이나 일의 상황을 이해하고 아는 능력."
+  },
+  {
+    "id": "appearance_032",
+    "value": "눈가루",
+    "description": "눈송이가 부서진 알갱이."
+  },
+  {
+    "id": "appearance_033",
+    "value": "눈가리개",
+    "description": "잠잘 때나 눈병이 났을 때 눈을 가리는 물건."
+  },
+  {
+    "id": "appearance_034",
+    "value": "눈가림",
+    "description": "겉만 꾸며서 남의 눈을 속이는 일."
+  },
+  {
+    "id": "appearance_035",
+    "value": "눈구덩이",
+    "description": "눈이 많이 쌓인 가운데."
+  },
+  {
+    "id": "appearance_036",
+    "value": "눈구멍",
+    "description": "눈알이 들어 있는 구멍."
+  },
+  {
+    "id": "appearance_037",
+    "value": "눈금",
+    "description": "길이나 무게 등을 표시하기 위하여 자나 저울 등에 표시해 놓은 선."
+  },
+  {
+    "id": "appearance_038",
+    "value": "눈깔사탕",
+    "description": "크고 둥근 사탕."
+  },
+  {
+    "id": "appearance_039",
+    "value": "눈꺼풀",
+    "description": "눈을 감을 때 눈알을 덮는 피부."
+  },
+  {
+    "id": "appearance_040",
+    "value": "눈꼴",
+    "description": "(낮잡아 이르는 말로) 눈의 생김새나 눈을 움직이는 모양."
+  },
+  {
+    "id": "appearance_041",
+    "value": "눈꼴사납다",
+    "description": "말이나 행동이 보기에 거슬리고 밉다."
+  },
+  {
+    "id": "appearance_042",
+    "value": "눈높이",
+    "description": "서 있는 사람의 눈까지의 높이."
+  },
+  {
+    "id": "appearance_043",
+    "value": "눈대중",
+    "description": "눈으로 보아 크기, 수량, 무게 등을 대강 짐작함."
+  },
+  {
+    "id": "appearance_044",
+    "value": "눈덩이",
+    "description": "동그랗게 뭉쳐 놓은 눈."
+  },
+  {
+    "id": "appearance_045",
+    "value": "눈독",
+    "description": "욕심이 나서 매우 관심 있게 보는 것."
+  },
+  {
+    "id": "appearance_046",
+    "value": "눈두덩",
+    "description": "눈의 가장자리나 주변의 불룩한 부분."
+  },
+  {
+    "id": "appearance_047",
+    "value": "눈뜬장님",
+    "description": "눈을 뜨고는 있으나 실제로는 보지 못하는 사람."
+  },
+  {
+    "id": "appearance_048",
+    "value": "눈망울",
+    "description": "눈동자가 있는 눈알의 가운데 부분."
+  },
+  {
+    "id": "appearance_049",
+    "value": "눈매",
+    "description": "눈의 모양."
+  },
+  {
+    "id": "appearance_050",
+    "value": "눈맵시",
+    "description": "눈의 생김새."
+  },
+  {
+    "id": "appearance_051",
+    "value": "눈물겹다",
+    "description": "눈물이 날 만큼 애처롭거나 가엾다."
+  },
+  {
+    "id": "appearance_052",
+    "value": "눈물바다",
+    "description": "(비유적으로) 한자리에서 많은 사람이 한꺼번에 울거나 눈물을 많이 흘리는 상황."
+  },
+  {
+    "id": "appearance_053",
+    "value": "눈물샘",
+    "description": "눈물을 만들어 내보내는 기관."
+  },
+  {
+    "id": "appearance_054",
+    "value": "눈발",
+    "description": "힘 있게 내리는 눈."
+  },
+  {
+    "id": "appearance_055",
+    "value": "눈방울",
+    "description": "맑고 생기 있어 보이는 눈알."
+  },
+  {
+    "id": "appearance_056",
+    "value": "눈밭",
+    "description": "눈이 쌓인 넓은 땅."
+  },
+  {
+    "id": "appearance_057",
+    "value": "눈사태",
+    "description": "산이나 절벽 등에 쌓인 눈이 갑자기 무너지면서 아래로 한꺼번에 떨어지는 일."
+  },
+  {
+    "id": "appearance_058",
+    "value": "눈살",
+    "description": "두 눈썹 사이에 있는 주름."
+  },
+  {
+    "id": "appearance_059",
+    "value": "눈서리",
+    "description": "눈과 서리. 또는 눈과 서리가 섞여서 내리는 것."
+  },
+  {
+    "id": "appearance_060",
+    "value": "눈속임",
+    "description": "남의 눈을 속이는 것."
+  },
+  {
+    "id": "appearance_061",
+    "value": "눈시울",
+    "description": "속눈썹이 있는 눈의 주위."
+  },
+  {
+    "id": "appearance_062",
+    "value": "눈썰미",
+    "description": "한두 번 보고도 잘 기억하거나 그대로 따라 하는 재주."
+  },
+  {
+    "id": "appearance_063",
+    "value": "눈알",
+    "description": "공처럼 동그란 눈의 부분."
+  },
+  {
+    "id": "appearance_064",
+    "value": "눈어림",
+    "description": "크기나 수량, 상태 등을 눈으로 보아 대강 짐작함."
+  },
+  {
+    "id": "appearance_065",
+    "value": "눈언저리",
+    "description": "눈 주위."
+  },
+  {
+    "id": "appearance_066",
+    "value": "눈엣가시",
+    "description": "몹시 미워서 보기가 싫은 사람."
+  },
+  {
+    "id": "appearance_067",
+    "value": "눈요기",
+    "description": "눈으로 보기만 하면서 만족을 느끼는 것."
+  },
+  {
+    "id": "appearance_068",
+    "value": "눈웃음",
+    "description": "소리 내지 않고 눈의 표정으로 짓는 웃음."
+  },
+  {
+    "id": "appearance_069",
+    "value": "눈인사",
+    "description": "소리 없이 눈짓으로 가볍게 하는 인사."
+  },
+  {
+    "id": "appearance_070",
+    "value": "눈자위",
+    "description": "눈알의 바깥 부분."
+  },
+  {
+    "id": "appearance_071",
+    "value": "눈짐작",
+    "description": "크기나 수량, 상태 등을 눈으로 보아 대강 짐작하는 것."
+  },
+  {
+    "id": "appearance_072",
+    "value": "눈짓",
+    "description": "눈을 움직여 상대에게 무엇을 알리거나 지시하는 것."
+  },
+  {
+    "id": "appearance_073",
+    "value": "눈초리",
+    "description": "귀 쪽으로 가늘어지는 눈의 끝부분."
+  },
+  {
+    "id": "appearance_074",
+    "value": "눈총",
+    "description": "싫거나 미워서 날카롭게 노려보는 눈길."
+  },
+  {
+    "id": "appearance_075",
+    "value": "눈치코치",
+    "description": "(속되게 강조하는 말로) 눈치."
+  },
+  {
+    "id": "appearance_076",
+    "value": "눈칫밥",
+    "description": "남의 눈치를 보아 가며 얻어먹는 밥."
+  },
+  {
+    "id": "appearance_077",
+    "value": "눈꼽",
+    "description": "→ 눈곱"
+  },
+  {
+    "id": "appearance_078",
+    "value": "겨울눈",
+    "description": "늦여름부터 가을 사이에 생겨 겨울을 지낸 후 이듬해 봄이 되어 자라는 싹."
+  },
+  {
+    "id": "appearance_079",
+    "value": "꽃눈",
+    "description": "식물에서 꽃이 될 싹."
+  },
+  {
+    "id": "appearance_080",
+    "value": "맨눈",
+    "description": "안경이나 망원경, 현미경 등을 이용하지 않고 직접 보는 눈."
+  },
+  {
+    "id": "appearance_081",
+    "value": "밤눈",
+    "description": "밤에 사물을 볼 수 있는 시력."
+  },
+  {
+    "id": "appearance_082",
+    "value": "첫눈",
+    "description": "무엇을 처음 보았을 때의 느낌이나 인상."
+  },
+  {
+    "id": "appearance_083",
+    "value": "한눈",
+    "description": "한 번 봄. 또는 잠깐 봄."
+  },
+  {
+    "id": "appearance_084",
+    "value": "곁눈",
+    "description": "남이 모르도록 얼굴을 돌리지 않고 눈알만 굴려서 보는 시선."
+  },
+  {
+    "id": "appearance_085",
+    "value": "길눈",
+    "description": "한 번 가 본 길을 잘 익혀 두어 기억하는 능력."
+  },
+  {
+    "id": "appearance_086",
+    "value": "머리",
+    "description": "사람이나 동물의 몸에서 얼굴과 머리털이 있는 부분을 모두 포함한 목 위의 부분."
+  },
+  {
+    "id": "appearance_087",
+    "value": "머리빗",
+    "description": "머리카락을 빗는 데 쓰는 도구."
+  },
+  {
+    "id": "appearance_088",
+    "value": "머리카락",
+    "description": "머리털 하나하나."
+  },
+  {
+    "id": "appearance_089",
+    "value": "머리핀",
+    "description": "머리카락을 고정시키는 핀."
+  },
+  {
+    "id": "appearance_090",
+    "value": "머리끝",
+    "description": "머리의 맨 윗부분."
+  },
+  {
+    "id": "appearance_091",
+    "value": "머리띠",
+    "description": "이마에 두르는 띠."
+  },
+  {
+    "id": "appearance_092",
+    "value": "머리숱",
+    "description": "머리카락의 양."
+  },
+  {
+    "id": "appearance_093",
+    "value": "머리채",
+    "description": "늘어뜨린 머리카락."
+  },
+  {
+    "id": "appearance_094",
+    "value": "머리칼",
+    "description": "머리털 하나하나."
+  },
+  {
+    "id": "appearance_095",
+    "value": "머리털",
+    "description": "머리에 난 털."
+  },
+  {
+    "id": "appearance_096",
+    "value": "머리통",
+    "description": "머리의 둘레."
+  },
+  {
+    "id": "appearance_097",
+    "value": "머리글자",
+    "description": "보통 알파벳 표기에서 어떤 단어의 처음에 오는 글자."
+  },
+  {
+    "id": "appearance_098",
+    "value": "머리기사",
+    "description": "신문이나 잡지에서 가장 앞면에 싣는 중요한 기사."
+  },
+  {
+    "id": "appearance_099",
+    "value": "머리꼭지",
+    "description": "머리의 맨 윗부분."
+  },
+  {
+    "id": "appearance_100",
+    "value": "머리끄덩이",
+    "description": "머리카락을 한데 뭉친 것."
+  },
+  {
+    "id": "appearance_101",
+    "value": "머리말",
+    "description": "책이나 글의 첫 부분에 내용이나 목적 등을 간단하게 적은 글."
+  },
+  {
+    "id": "appearance_102",
+    "value": "머리맡",
+    "description": "누워 있는 사람의 머리 주위."
+  },
+  {
+    "id": "appearance_103",
+    "value": "단발머리",
+    "description": "귀밑에서 어깨선 정도까지 오는 짧은 머리."
+  },
+  {
+    "id": "appearance_104",
+    "value": "돼지머리",
+    "description": "잡은 돼지의 머리 부분."
+  },
+  {
+    "id": "appearance_105",
+    "value": "뒷머리",
+    "description": "머리의 뒷부분."
+  },
+  {
+    "id": "appearance_106",
+    "value": "밥상머리",
+    "description": "차려 놓은 밥상의 한쪽이나 그 가까이."
+  },
+  {
+    "id": "appearance_107",
+    "value": "빡빡머리",
+    "description": "아주 짧게 자른 머리. 또는 그런 머리 모양을 한 사람."
+  },
+  {
+    "id": "appearance_108",
+    "value": "생머리",
+    "description": "파마를 하지 않은 곧은 머리카락."
+  },
+  {
+    "id": "appearance_109",
+    "value": "앞머리",
+    "description": "머리의 앞부분."
+  },
+  {
+    "id": "appearance_110",
+    "value": "파마머리",
+    "description": "기계나 약품으로 구불구불하게 한 머리."
+  },
+  {
+    "id": "appearance_111",
+    "value": "거머리",
+    "description": "얕은 물속에 살며 배 쪽의 빨판으로 다른 동물에 달라붙어서 피를 빨아 먹으며 사는 까만 벌레."
+  },
+  {
+    "id": "appearance_112",
+    "value": "골머리",
+    "description": "(속된 말로) 머리."
+  },
+  {
+    "id": "appearance_113",
+    "value": "곱슬머리",
+    "description": "둥글게 말려 있는 머리카락이나 그런 머리카락을 가진 사람."
+  },
+  {
+    "id": "appearance_114",
+    "value": "귀밑머리",
+    "description": "이마 한가운데를 중심으로 좌우로 갈라 귀 뒤로 넘겨서 땋은 머리."
+  },
+  {
+    "id": "appearance_115",
+    "value": "글머리",
+    "description": "글을 시작하는 처음 부분."
+  },
+  {
+    "id": "appearance_116",
+    "value": "까까머리",
+    "description": "아주 짧게 자른 머리. 또는 그런 머리 모양을 한 사람."
+  },
+  {
+    "id": "appearance_117",
+    "value": "끄트머리",
+    "description": "끝이 되는 부분."
+  },
+  {
+    "id": "appearance_118",
+    "value": "끝머리",
+    "description": "일의 순서나 위치의 끝이 되는 부분."
+  },
+  {
+    "id": "appearance_119",
+    "value": "넌덜머리",
+    "description": "(속된 말로) 넌더리."
+  },
+  {
+    "id": "appearance_120",
+    "value": "대머리",
+    "description": "머리털이 빠져 벗어진 머리. 또는 그런 사람."
+  },
+  {
+    "id": "appearance_121",
+    "value": "더벅머리",
+    "description": "더부룩하게 흩어진 머리카락. 또는 그런 머리 모양을 가진 사람."
+  },
+  {
+    "id": "appearance_122",
+    "value": "돌머리",
+    "description": "(속된 말로) 머리가 매우 나쁘고 어리석은 사람."
+  },
+  {
+    "id": "appearance_123",
+    "value": "들머리",
+    "description": "들어가는 첫 부분."
+  },
+  {
+    "id": "appearance_124",
+    "value": "떠꺼머리",
+    "description": "(옛날에) 결혼할 나이가 된 총각이나 처녀가 땋아 늘인 머리. 또는 그런 머리를 한 사람."
+  },
+  {
+    "id": "appearance_125",
+    "value": "말머리",
+    "description": "이야기를 할 때에 말의 시작 부분."
+  },
+  {
+    "id": "appearance_126",
+    "value": "뱃머리",
+    "description": "배의 앞 끝."
+  },
+  {
+    "id": "appearance_127",
+    "value": "버르장머리",
+    "description": "(속된 말로) 버릇."
+  },
+  {
+    "id": "appearance_128",
+    "value": "베갯머리",
+    "description": "베개를 베고 누웠을 때 머리가 향한 쪽의 가장 가까운 곳."
+  },
+  {
+    "id": "appearance_129",
+    "value": "상고머리",
+    "description": "앞머리와 정수리 부분을 남기고 옆머리와 뒷머리를 짧게 깎은 머리 모양."
+  },
+  {
+    "id": "appearance_130",
+    "value": "성깔머리",
+    "description": "(낮잡아 이르는 말로) 성깔."
+  },
+  {
+    "id": "appearance_131",
+    "value": "소갈머리",
+    "description": "(낮잡아 이르는 말로) 마음이나 속에 품고 있는 생각."
+  },
+  {
+    "id": "appearance_132",
+    "value": "쇠머리",
+    "description": "죽인 소의 머리."
+  },
+  {
+    "id": "appearance_133",
+    "value": "양지머리",
+    "description": "소의 가슴에 붙은 뼈와 살."
+  },
+  {
+    "id": "appearance_134",
+    "value": "우두머리",
+    "description": "어떤 일이나 집단에서 가장 뛰어나거나 지위가 높은 사람."
+  },
+  {
+    "id": "appearance_135",
+    "value": "인정머리",
+    "description": "(속된 말로) 남을 생각하고 도와주는 따뜻한 마음."
+  },
+  {
+    "id": "appearance_136",
+    "value": "정신머리",
+    "description": "(속된 말로) 무엇에 대해 느끼고 생각하고 판단하는 능력."
+  },
+  {
+    "id": "appearance_137",
+    "value": "주변머리",
+    "description": "(속된 말로) 일이 잘되도록 중간에서 힘쓰거나 일을 융통성 있게 함. 또는 그런 재주."
+  },
+  {
+    "id": "appearance_138",
+    "value": "중머리",
+    "description": "빡빡 깎은 중의 머리. 또는 그런 머리의 중."
+  },
+  {
+    "id": "appearance_139",
+    "value": "진절머리",
+    "description": "(속된 말로) 몹시 싫거나 괴롭거나 끔찍할 때 몸을 떠는 것."
+  },
+  {
+    "id": "appearance_140",
+    "value": "찰거머리",
+    "description": "몸이 작고 빨판이 있어서 잘 들러붙어 떨어지지 않는 거머리."
+  },
+  {
+    "id": "appearance_141",
+    "value": "채신머리",
+    "description": "(속된 말로) 세상을 살아가는 데 필요한 몸가짐이나 행동."
+  },
+  {
+    "id": "appearance_142",
+    "value": "책상머리",
+    "description": "책상의 한쪽 자리."
+  },
+  {
+    "id": "appearance_143",
+    "value": "첫머리",
+    "description": "어떤 것이 시작되는 부분."
+  },
+  {
+    "id": "appearance_144",
+    "value": "흰머리",
+    "description": "하얗게 된 머리카락."
+  },
+  {
+    "id": "appearance_145",
+    "value": "소견머리",
+    "description": "(속된 말로) 어떤 일이나 사물을 보고 느낀 생각이나 의견."
+  },
+  {
+    "id": "appearance_146",
+    "value": "개머리판",
+    "description": "총을 쏠 때 어깨에 받치는 데 쓰는 넓적한 아랫부분."
+  },
+  {
+    "id": "appearance_147",
+    "value": "피부",
+    "description": "사람이나 동물의 몸을 싸고 있는 살의 겉 부분."
+  },
+  {
+    "id": "appearance_148",
+    "value": "피부과",
+    "description": "피부에 관한 질병을 치료하는 의학 분야. 또는 그 분야의 병원."
+  },
+  {
+    "id": "appearance_149",
+    "value": "피부병",
+    "description": "피부에 생기는 병."
+  },
+  {
+    "id": "appearance_150",
+    "value": "피부색",
+    "description": "사람의 살갗의 색."
+  },
+  {
+    "id": "appearance_151",
+    "value": "키",
+    "description": "사람이나 동물이 바로 섰을 때의 발에서부터 머리까지의 몸의 길이."
+  },
+  {
+    "id": "appearance_152",
+    "value": "키위",
+    "description": "달걀 모양에 갈색 털이 덮여 있으며, 속 한가운데 부분은 옅은 노란색이고 그 둘레는 옅은 녹색이며 깨알 같은 씨가 박혀 있는 과일."
+  },
+  {
+    "id": "appearance_153",
+    "value": "키스",
+    "description": "사랑의 표현으로 상대의 입에 자기의 입을 대어 맞춤."
+  },
+  {
+    "id": "appearance_154",
+    "value": "키다리",
+    "description": "(놀리는 말로) 키가 큰 사람."
+  },
+  {
+    "id": "appearance_155",
+    "value": "키보드",
+    "description": "피아노나 오르간 같은 악기에서 손가락으로 누르거나 두들겨 소리를 내도록 하는 부분."
+  },
+  {
+    "id": "appearance_156",
+    "value": "키조개",
+    "description": "키나 부채 모양이고 껍질에 바퀴 모양의 줄이 팬 조개."
+  },
+  {
+    "id": "appearance_157",
+    "value": "키읔",
+    "description": "한글 자모 ‘ㅋ’의 이름."
+  },
+  {
+    "id": "appearance_158",
+    "value": "스키",
+    "description": "눈 위로 미끄러져 가도록 나무나 플라스틱으로 만든 좁고 긴 기구."
+  },
+  {
+    "id": "appearance_159",
+    "value": "쿠키",
+    "description": "밀가루 반죽에 여러 가지 재료를 넣고 구운 서양식 과자."
+  },
+  {
+    "id": "appearance_160",
+    "value": "아이스하키",
+    "description": "여섯 사람이 한 편이 되어 얼음판 위에서 스케이트를 신고 끝이 구부러진 막대기로 고무공을 쳐서 상대편 골에 넣는 운동 경기."
+  },
+  {
+    "id": "appearance_161",
+    "value": "위스키",
+    "description": "보리, 밀, 수수 등을 효모로 발효시켜 만든 서양 술."
+  },
+  {
+    "id": "appearance_162",
+    "value": "앉은키",
+    "description": "의자에 앉은 상태에서 앉은 면부터 머리끝까지의 길이."
+  },
+  {
+    "id": "appearance_163",
+    "value": "필드하키",
+    "description": "열한 명으로 이루어진 두 팀이 잔디로 만든 그라운드에서 스틱으로 공을 쳐서 상대편의 골에 넣는 경기."
+  },
+  {
+    "id": "appearance_164",
+    "value": "하키",
+    "description": "열한 명으로 이루어진 두 팀이 잔디로 만든 그라운드에서 스틱으로 공을 쳐서 상대편의 골에 넣는 경기."
+  },
+  {
+    "id": "appearance_165",
+    "value": "터키",
+    "description": "‘튀르키예’의 영어 이름."
+  },
+  {
+    "id": "appearance_166",
+    "value": "스키장",
+    "description": "스키를 탈 수 있는 시설을 갖춘 곳."
+  },
+  {
+    "id": "appearance_167",
+    "value": "패키지",
+    "description": "포장하여 우편으로 보내는 물품."
+  },
+  {
+    "id": "appearance_168",
+    "value": "골키퍼",
+    "description": "축구, 핸드볼, 하키 등에서 골문을 지켜 상대편의 골을 막는 선수."
+  },
+  {
+    "id": "appearance_169",
+    "value": "몸",
+    "description": "사람이나 동물의 모습을 이루는 머리부터 발까지의 전체. 또는 그것의 상태."
+  },
+  {
+    "id": "appearance_170",
+    "value": "몸살",
+    "description": "몸이 몹시 피로할 때 걸리는, 온몸이 쑤시고 기운이 없고 열이 나는 병."
+  },
+  {
+    "id": "appearance_171",
+    "value": "몸살감기",
+    "description": "몸이 몹시 피로해서 생기는 감기."
+  },
+  {
+    "id": "appearance_172",
+    "value": "몸동작",
+    "description": "몸을 움직이는 모양."
+  },
+  {
+    "id": "appearance_173",
+    "value": "몸매",
+    "description": "몸의 전체적인 모양새."
+  },
+  {
+    "id": "appearance_174",
+    "value": "몸무게",
+    "description": "몸의 무게."
+  },
+  {
+    "id": "appearance_175",
+    "value": "몸살기",
+    "description": "몸이 몹시 피로해서 병이 날 것 같은 기운."
+  },
+  {
+    "id": "appearance_176",
+    "value": "몸속",
+    "description": "몸의 속."
+  },
+  {
+    "id": "appearance_177",
+    "value": "몸조심",
+    "description": "건강을 해치지 않도록 몸을 조심해서 돌봄."
+  },
+  {
+    "id": "appearance_178",
+    "value": "몸짓",
+    "description": "몸을 움직이는 모양."
+  },
+  {
+    "id": "appearance_179",
+    "value": "몸통",
+    "description": "사람이나 동물의 몸에서 머리, 팔, 다리 등을 뺀 중심 부분."
+  },
+  {
+    "id": "appearance_180",
+    "value": "몸가짐",
+    "description": "몸을 보살피거나 가꾸거나 움직이는 태도."
+  },
+  {
+    "id": "appearance_181",
+    "value": "몸값",
+    "description": "누군가의 소유물로 팔려온 사람의 가치를 돈으로 계산한 액수."
+  },
+  {
+    "id": "appearance_182",
+    "value": "몸놀림",
+    "description": "몸의 움직임."
+  },
+  {
+    "id": "appearance_183",
+    "value": "몸단장",
+    "description": "옷, 화장, 액세서리 등으로 몸을 보기 좋게 꾸밈."
+  },
+  {
+    "id": "appearance_184",
+    "value": "몸뚱이",
+    "description": "사람이나 동물의 팔, 다리, 머리를 제외한 몸."
+  },
+  {
+    "id": "appearance_185",
+    "value": "몸보신",
+    "description": "몸에 좋은 약이나 음식 등을 먹어서 몸의 영양을 보충함."
+  },
+  {
+    "id": "appearance_186",
+    "value": "몸부림",
+    "description": "감정이 거세지거나 어떤 자극을 받아 몸을 이리저리 심하게 흔들거나 움직임."
+  },
+  {
+    "id": "appearance_187",
+    "value": "몸뻬",
+    "description": "여자들이 일할 때 편하게 입는 헐렁한 바지."
+  },
+  {
+    "id": "appearance_188",
+    "value": "몸서리",
+    "description": "몹시 싫거나 무서워서 온몸이 떨리는 일."
+  },
+  {
+    "id": "appearance_189",
+    "value": "몸싸움",
+    "description": "서로 몸을 부딪치거나 때리면서 싸우는 일."
+  },
+  {
+    "id": "appearance_190",
+    "value": "몸조리",
+    "description": "약해진 몸의 기력을 되찾기 위해 쉬면서 몸을 보살피고 돌보는 일."
+  },
+  {
+    "id": "appearance_191",
+    "value": "몸종",
+    "description": "(옛날에) 양반집 여자 곁에서 잔심부름을 하던 여자 종."
+  },
+  {
+    "id": "appearance_192",
+    "value": "몸집",
+    "description": "몸의 크기나 부피."
+  },
+  {
+    "id": "appearance_193",
+    "value": "몸차림",
+    "description": "옷, 화장, 액세서리 등으로 몸을 보기 좋게 꾸밈."
+  },
+  {
+    "id": "appearance_194",
+    "value": "몸체",
+    "description": "물체에서 가장 중심을 이루는 부분."
+  },
+  {
+    "id": "appearance_195",
+    "value": "몸치장",
+    "description": "옷, 화장, 액세서리 등으로 몸을 보기 좋게 꾸밈."
+  },
+  {
+    "id": "appearance_196",
+    "value": "맨몸",
+    "description": "아무것도 입지 않은 벌거벗은 몸."
+  },
+  {
+    "id": "appearance_197",
+    "value": "온몸",
+    "description": "몸 전체."
+  },
+  {
+    "id": "appearance_198",
+    "value": "알몸",
+    "description": "아무것도 입지 않은 몸."
+  },
+  {
+    "id": "appearance_199",
+    "value": "윗몸",
+    "description": "허리 윗부분."
+  },
+  {
+    "id": "appearance_200",
+    "value": "잇몸",
+    "description": "이뿌리를 둘러싸고 있는 단단한 살."
+  },
+  {
+    "id": "appearance_201",
+    "value": "홀몸",
+    "description": "아내나 남편 또는 형제가 없는 사람."
+  },
+  {
+    "id": "appearance_202",
+    "value": "홑몸",
+    "description": "가족이 없는 혼자의 몸."
+  },
+  {
+    "id": "appearance_203",
+    "value": "웃몸",
+    "description": "→ 윗몸"
+  },
+  {
+    "id": "appearance_204",
+    "value": "맨몸뚱이",
+    "description": "(속된 말로) 아무것도 입지 않은 벌거벗은 몸."
+  },
+  {
+    "id": "appearance_205",
+    "value": "알몸뚱이",
+    "description": "(속된 말로) 아무것도 입지 않은 몸."
+  },
+  {
+    "id": "appearance_206",
+    "value": "외모",
+    "description": "사람의 겉으로 보이는 모양."
+  },
+  {
+    "id": "appearance_207",
+    "value": "미남",
+    "description": "얼굴이 잘생긴 남자."
+  },
+  {
+    "id": "appearance_208",
+    "value": "미인",
+    "description": "얼굴이나 몸매가 아름다운 여자."
+  },
+  {
+    "id": "appearance_209",
+    "value": "미인계",
+    "description": "어떤 목적을 이루기 위해 예쁜 여자를 이용하여 남자를 꾀는 방법."
+  },
+  {
+    "id": "appearance_210",
+    "value": "미인박명",
+    "description": "아름다운 여자는 불행하거나 몸이 약하여 젊은 나이에 죽는 경우가 많음."
+  },
+  {
+    "id": "appearance_211",
+    "value": "절세미인",
+    "description": "세상에 비교할 만한 사람이 없을 정도로 뛰어나게 아름다운 여자."
+  },
+  {
+    "id": "appearance_212",
+    "value": "팔방미인",
+    "description": "여러 모로 흠잡을 데 없이 아름다운 여자."
+  },
+  {
+    "id": "appearance_213",
+    "value": "미소",
+    "description": "소리 없이 빙긋이 웃는 웃음."
+  },
+  {
+    "id": "appearance_214",
+    "value": "미소년",
+    "description": "얼굴이 예쁜 소년."
+  },
+  {
+    "id": "appearance_215",
+    "value": "미소하다",
+    "description": "아주 작다."
+  },
+  {
+    "id": "appearance_216",
+    "value": "정미소",
+    "description": "쌀을 찧는 일을 전문적으로 하는 곳."
+  }
+]

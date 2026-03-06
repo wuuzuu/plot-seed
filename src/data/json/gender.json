@@ -1,0 +1,237 @@
+[
+  {
+    "id": "gender_001",
+    "value": "남장한 여전사",
+    "description": "신분을 숨기고 남성으로 살아가는 여성 전사. 정체가 밝혀지는 순간이 클라이맥스.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_002",
+    "value": "여장한 황제의 밀정",
+    "description": "적국에 잠입하기 위해 여성으로 위장한 남성 첩보원.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_003",
+    "value": "쌍둥이인 척 살아가는 왕자",
+    "description": "죽은 쌍둥이 형제의 이름으로 살아가는 왕족.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_004",
+    "value": "몸이 뒤바뀐 남녀",
+    "description": "마법 사고로 서로의 육체에 갇힌 두 사람.",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_005",
+    "value": "성별 불명의 신수",
+    "description": "인간의 눈으로는 성별을 구분할 수 없는 신성한 존재.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_006",
+    "value": "전생이 반대 성별",
+    "description": "전생에서 남성이었으나 이번 생에 여성으로 환생한 인물.",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_007",
+    "value": "중성적 외모의 악역 공자",
+    "description": "남녀 모두를 매혹시키는 중성적 외모의 귀족 악역.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_008",
+    "value": "여신의 그릇이 된 남성",
+    "description": "여신의 신탁을 받기 위해 여성의 정체성을 부여받은 사제.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_009",
+    "value": "남성으로 등록된 영애",
+    "description": "가문의 대를 잇기 위해 공식적으로 남성으로 기록된 귀족 영애.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_010",
+    "value": "정령에 의해 성별이 반전된 기사",
+    "description": "저주 혹은 계약으로 성별이 바뀐 채 임무를 수행하는 기사.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_011",
+    "value": "오빠 역할을 하는 쌍둥이 언니",
+    "description": "남동생 대신 오빠로 위장해 가문을 지키는 쌍둥이 자매.",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_012",
+    "value": "악녀로 빙의한 현대 여성",
+    "description": "소설 속 악녀 캐릭터에 빙의되어 정체성 혼란을 겪는 주인공.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_013",
+    "value": "황제를 대리하는 황후",
+    "description": "황제가 실종된 후 남장으로 황제 역할을 대행하는 황후.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_014",
+    "value": "마왕의 화신으로 소환된 소녀",
+    "description": "남성이었던 마왕의 영혼이 여성의 몸에 봉인되어 소환됨.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_015",
+    "value": "성별을 숨긴 수도원의 수사",
+    "description": "여성이지만 수도원 입소를 위해 남성으로 위장한 인물.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_016",
+    "value": "마법으로 노화된 소년",
+    "description": "어린 소년이 마법 부작용으로 성인 남성의 육체를 갖게 됨.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_017",
+    "value": "두 인격이 공존하는 왕",
+    "description": "낮에는 냉혹한 왕, 밤에는 다른 성격의 인물로 분리된 존재.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_018",
+    "value": "인간으로 변한 여성 용",
+    "description": "용이 인간 여성의 형태를 빌려 세상에 내려온 존재.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_019",
+    "value": "반신반인의 성별 초월 존재",
+    "description": "신과 인간 사이에서 태어나 성별 개념을 초월한 존재.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_020",
+    "value": "죽은 공주를 연기하는 평민",
+    "description": "처형된 공주 대신 그 역할을 강요받은 평민 여성.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_021",
+    "value": "남성 전용 기사단의 유일한 여성",
+    "description": "성별을 숨기고 최강 기사단에 잠입한 여성 기사.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_022",
+    "value": "몸을 공유하는 남매 영혼",
+    "description": "하나의 육체에 남매의 영혼이 번갈아 깃드는 저주받은 존재.",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_023",
+    "value": "여성으로 환생한 전설의 검사",
+    "description": "전설적인 남성 검사가 여성으로 환생해 과거의 기억을 되찾음.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_024",
+    "value": "성별을 바꾸는 마법 반지 소유자",
+    "description": "착용 시 성별이 전환되는 마법 아이템을 가진 인물.",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "gender_025",
+    "value": "남장 여성인 줄 알았던 미소년",
+    "description": "독자와 상대 캐릭터 모두 여성으로 오해했지만 실제 남성인 인물.",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  }
+]

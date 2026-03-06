@@ -1,0 +1,207 @@
+[
+  {
+    "id": "personality_001",
+    "value": "차갑다",
+    "description": "피부에 닿는 느낌이 차다."
+  },
+  {
+    "id": "personality_002",
+    "value": "따뜻하다",
+    "description": "아주 덥지 않고 기분이 좋은 정도로 온도가 알맞게 높다."
+  },
+  {
+    "id": "personality_003",
+    "value": "착하다",
+    "description": "마음씨나 행동 등이 곱고 바르며 상냥하다."
+  },
+  {
+    "id": "personality_004",
+    "value": "침착하다",
+    "description": "쉽게 흥분하지 않고 행동이 조심스럽고 차분하다."
+  },
+  {
+    "id": "personality_005",
+    "value": "나쁘다",
+    "description": "좋지 아니하다."
+  },
+  {
+    "id": "personality_006",
+    "value": "강하다",
+    "description": "물체가 굳고 단단하다."
+  },
+  {
+    "id": "personality_007",
+    "value": "건강하다",
+    "description": "몸이나 정신이 이상이 없이 튼튼하다."
+  },
+  {
+    "id": "personality_008",
+    "value": "막강하다",
+    "description": "맞서 싸울 수 없을 만큼 매우 강하다."
+  },
+  {
+    "id": "personality_009",
+    "value": "부강하다",
+    "description": "나라의 살림이 넉넉하고 군사력이 강하다."
+  },
+  {
+    "id": "personality_010",
+    "value": "완강하다",
+    "description": "태도가 매섭고 의지가 굳세다."
+  },
+  {
+    "id": "personality_011",
+    "value": "평강하다",
+    "description": "걱정이나 탈이 없다. 또는 무사히 잘 있다."
+  },
+  {
+    "id": "personality_012",
+    "value": "약하다",
+    "description": "힘의 정도가 작다."
+  },
+  {
+    "id": "personality_013",
+    "value": "검약하다",
+    "description": "돈이나 물건 등을 아껴 쓰는 데가 있다."
+  },
+  {
+    "id": "personality_014",
+    "value": "고약하다",
+    "description": "맛, 냄새 등이 역하거나 매우 좋지 않다."
+  },
+  {
+    "id": "personality_015",
+    "value": "나약하다",
+    "description": "뜻이나 의지가 굳세지 못하고 약하다."
+  },
+  {
+    "id": "personality_016",
+    "value": "문약하다",
+    "description": "학문만을 중요시하여 정신적으로나 신체적으로 나약하다."
+  },
+  {
+    "id": "personality_017",
+    "value": "미약하다",
+    "description": "보잘것없이 아주 작고 약하다."
+  },
+  {
+    "id": "personality_018",
+    "value": "박약하다",
+    "description": "의지나 체력 등이 굳세지 못하고 허약하다."
+  },
+  {
+    "id": "personality_019",
+    "value": "병약하다",
+    "description": "병 때문에 몸이 약하다. 또는 몸이 약해서 병에 잘 걸리는 상태이다."
+  },
+  {
+    "id": "personality_020",
+    "value": "빈약하다",
+    "description": "어떤 일의 내용이나 상태가 충분하지 못하고 보잘것없다."
+  },
+  {
+    "id": "personality_021",
+    "value": "섬약하다",
+    "description": "가냘프고 약하다."
+  },
+  {
+    "id": "personality_022",
+    "value": "쇠약하다",
+    "description": "힘이 없고 약하다."
+  },
+  {
+    "id": "personality_023",
+    "value": "심약하다",
+    "description": "마음이 매우 여리고 약하다."
+  },
+  {
+    "id": "personality_024",
+    "value": "연약하다",
+    "description": "무르고 약하다."
+  },
+  {
+    "id": "personality_025",
+    "value": "유약하다",
+    "description": "성격이나 태도 등이 부드럽고 약하다."
+  },
+  {
+    "id": "personality_026",
+    "value": "취약하다",
+    "description": "일을 진행하는 상황이나 환경이 탄탄하지 못하고 약하다."
+  },
+  {
+    "id": "personality_027",
+    "value": "태연자약하다",
+    "description": "마음에 어떠한 자극을 받아도 흔들림이 없이 아무렇지 않다."
+  },
+  {
+    "id": "personality_028",
+    "value": "허약하다",
+    "description": "힘이나 기운이 없고 약하다."
+  },
+  {
+    "id": "personality_029",
+    "value": "오만하다",
+    "description": "잘난 체하고 건방지다."
+  },
+  {
+    "id": "personality_030",
+    "value": "겸손하다",
+    "description": "남을 존중하고 자기를 낮추는 마음이나 태도가 있다."
+  },
+  {
+    "id": "personality_031",
+    "value": "냉정하다",
+    "description": "태도가 따뜻한 정이 없고 차갑다."
+  },
+  {
+    "id": "personality_032",
+    "value": "친절하다",
+    "description": "사람을 대하는 태도가 상냥하고 부드럽다."
+  },
+  {
+    "id": "personality_033",
+    "value": "불친절하다",
+    "description": "사람을 대하는 태도가 상냥하거나 부드럽지 않다."
+  },
+  {
+    "id": "personality_034",
+    "value": "잔인하다",
+    "description": "인정이 없고 아주 매섭고 독하다."
+  },
+  {
+    "id": "personality_035",
+    "value": "용감하다",
+    "description": "용기가 있고 씩씩하다."
+  },
+  {
+    "id": "personality_036",
+    "value": "소심하다",
+    "description": "겁이 많아 대담하지 못하고 지나치게 조심스럽다."
+  },
+  {
+    "id": "personality_037",
+    "value": "활발하다",
+    "description": "생기가 있고 힘차다."
+  },
+  {
+    "id": "personality_038",
+    "value": "조용하다",
+    "description": "아무 소리도 들리지 않다."
+  },
+  {
+    "id": "personality_039",
+    "value": "조용조용하다",
+    "description": "말이나 행동이 시끄럽지 않고 매우 얌전하다."
+  },
+  {
+    "id": "personality_040",
+    "value": "진지하다",
+    "description": "태도나 성격이 경솔하지 않고 신중하고 성실하다."
+  },
+  {
+    "id": "personality_041",
+    "value": "장난스럽다",
+    "description": "장난하는 듯한 태도가 있다."
+  }
+]

@@ -1,0 +1,578 @@
+[
+  {
+    "id": "appearance_001",
+    "value": "흑발 흑안",
+    "description": "칠흑 같은 머리카락과 어둠을 담은 눈동자",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_002",
+    "value": "은발에 붉은 눈",
+    "description": "달빛 같은 은발과 핏빛 홍안의 조합",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_003",
+    "value": "금발 벽안",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_004",
+    "value": "백발에 보라색 눈",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_005",
+    "value": "눈가의 흉터",
+    "description": "왼쪽 눈가를 가로지르는 오래된 칼자국",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_006",
+    "value": "입술 위의 점",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_007",
+    "value": "이종색 눈동자",
+    "description": "한쪽은 금색, 다른 한쪽은 은색인 눈",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_008",
+    "value": "목의 낙인",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_009",
+    "value": "새빨간 머리카락",
+    "description": "불꽃처럼 타오르는 진홍빛 장발",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_010",
+    "value": "쇄골의 문신",
+    "description": "쇄골을 따라 새겨진 고대 문자 문신",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_011",
+    "value": "창백한 백옥 피부",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_012",
+    "value": "황금빛 눈동자",
+    "description": "빛에 따라 반짝이는 금색 홍채",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_013",
+    "value": "청록색 머리카락",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_014",
+    "value": "손등의 마력 낙인",
+    "description": "마력 사용 시 빛나는 봉인 문양",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_015",
+    "value": "날카로운 송곳니",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_016",
+    "value": "눈 아래 붉은 점",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_017",
+    "value": "보랏빛 머리카락",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_018",
+    "value": "가슴의 검은 낙인",
+    "description": "심장 위에 새겨진 저주의 문양",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_019",
+    "value": "녹색 눈동자",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_020",
+    "value": "반쪽만 하얀 머리",
+    "description": "좌우가 흑발과 백발로 나뉜 머리",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_021",
+    "value": "뾰족한 귀",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_022",
+    "value": "등의 날개 문신",
+    "description": "등 전체를 뒤덮는 검은 날개 형상",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_023",
+    "value": "푸른 입술",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_024",
+    "value": "눈꺼풀의 금빛 문양",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_025",
+    "value": "구릿빛 피부",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_026",
+    "value": "목덜미의 흉터",
+    "description": "누군가에게 물린 듯한 두 개의 점 흉터",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_027",
+    "value": "분홍빛 머리카락",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_028",
+    "value": "은빛 눈썹",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_029",
+    "value": "이마의 보석 낙인",
+    "description": "이마 중앙에 박힌 듯한 붉은 보석 문양",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_030",
+    "value": "빛나는 눈동자",
+    "description": "어둠 속에서 희미하게 발광하는 눈",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_031",
+    "value": "흑발에 붉은 끝머리",
+    "description": "검은 머리카락 끝이 핏빛으로 물든 듯",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_032",
+    "value": "팔의 세로 흉터",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_033",
+    "value": "투명한 피부",
+    "description": "혈관이 비칠 정도로 창백하고 얇은 피부",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_034",
+    "value": "은발에 검은 줄기",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_035",
+    "value": "눈 위의 가로 흉터",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_036",
+    "value": "심홍색 눈동자",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_037",
+    "value": "머리카락 속 짐승의 귀",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_038",
+    "value": "뒷목의 봉인 문자",
+    "description": "고대어로 빼곡히 적힌 봉인 주문",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_039",
+    "value": "청색 피부",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_040",
+    "value": "수정처럼 맑은 눈",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_041",
+    "value": "불꽃 모양 문신",
+    "description": "오른팔을 타고 오르는 불꽃 형상의 붉은 문신",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_042",
+    "value": "금발에 흰 줄기",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_043",
+    "value": "별자리 주근깨",
+    "description": "얼굴에 별자리 모양으로 흩어진 주근깨",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_044",
+    "value": "눈 밑의 검은 무늬",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_045",
+    "value": "반백의 머리카락",
+    "description": "젊은 나이에 절반이 새어버린 머리",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_046",
+    "value": "세로로 찢어진 눈동자",
+    "description": "고양이과 짐승처럼 세로로 선 동공",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_047",
+    "value": "발목의 쇠사슬 낙인",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_048",
+    "value": "짙은 올리브 피부",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_049",
+    "value": "눈꺼풀의 문신",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_050",
+    "value": "은빛 속눈썹",
+    "description": "달빛처럼 빛나는 유난히 긴 은색 속눈썹",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_051",
+    "value": "목을 감은 흉터",
+    "description": "한때 목이 졸렸던 흔적의 고리 형 흉터",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_052",
+    "value": "색이 바랜 눈동자",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_053",
+    "value": "손목의 룬 문자 낙인",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_054",
+    "value": "흑발에 금빛 끝머리",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_055",
+    "value": "오팔빛 눈동자",
+    "description": "빛 각도에 따라 색이 변하는 신비로운 눈",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_056",
+    "value": "뺨의 부족 문신",
+    "description": "뺨을 따라 새겨진 고대 부족의 상징 문양",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_057",
+    "value": "밤하늘 같은 흑발",
+    "description": "별이 박힌 듯 은빛이 섞인 새까만 머리",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_058",
+    "value": "입꼬리의 흉터",
+    "genre": [
+      "fantasy",
+      "modern",
+      "school",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_059",
+    "value": "심장 위 봉인 낙인",
+    "description": "마력을 억누르는 붉고 복잡한 봉인 문양",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  },
+  {
+    "id": "appearance_060",
+    "value": "무지개빛 홍채",
+    "description": "감정에 따라 색이 바뀌는 다색 눈동자",
+    "genre": [
+      "fantasy",
+      "regression"
+    ]
+  }
+]

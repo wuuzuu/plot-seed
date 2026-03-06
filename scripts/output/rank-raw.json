@@ -1,0 +1,482 @@
+[
+  {
+    "id": "rank_001",
+    "value": "왕",
+    "description": "왕위가 이어지는 나라에서 나라를 다스리는 사람."
+  },
+  {
+    "id": "rank_002",
+    "value": "왕복",
+    "description": "갔다가 돌아옴."
+  },
+  {
+    "id": "rank_003",
+    "value": "왕자",
+    "description": "임금의 아들."
+  },
+  {
+    "id": "rank_004",
+    "value": "왕가",
+    "description": "왕의 집안."
+  },
+  {
+    "id": "rank_005",
+    "value": "왕개미",
+    "description": "검은색 또는 갈색의 몸에 금빛 털이 나 있는, 다른 개미보다 크기가 큰 개미."
+  },
+  {
+    "id": "rank_006",
+    "value": "왕게",
+    "description": "몸이 크고 붉은 자주색 등딱지를 갖고 있으며, 오른쪽 집게다리가 더 큰 특징을 지닌 게."
+  },
+  {
+    "id": "rank_007",
+    "value": "왕겨",
+    "description": "맨 처음 찧어서 벗겨 낸 벼의 겉껍질."
+  },
+  {
+    "id": "rank_008",
+    "value": "왕고모",
+    "description": "할아버지의 여자 형제."
+  },
+  {
+    "id": "rank_009",
+    "value": "왕고집",
+    "description": "아주 심한 고집. 또는 그런 고집을 부리는 사람."
+  },
+  {
+    "id": "rank_010",
+    "value": "왕관",
+    "description": "임금이 머리에 쓰는 관."
+  },
+  {
+    "id": "rank_011",
+    "value": "왕국",
+    "description": "임금이 다스리는 나라."
+  },
+  {
+    "id": "rank_012",
+    "value": "왕궁",
+    "description": "임금이 사는 궁전."
+  },
+  {
+    "id": "rank_013",
+    "value": "왕권",
+    "description": "임금이 지니고 있는 힘이나 권리."
+  },
+  {
+    "id": "rank_014",
+    "value": "왕년",
+    "description": "지나간 해."
+  },
+  {
+    "id": "rank_015",
+    "value": "왕눈이",
+    "description": "(놀리는 말로) 눈이 큰 사람."
+  },
+  {
+    "id": "rank_016",
+    "value": "왕도",
+    "description": "임금으로서 지켜야 하는 도리."
+  },
+  {
+    "id": "rank_017",
+    "value": "왕래",
+    "description": "사람들이 서로 오고 가고 함."
+  },
+  {
+    "id": "rank_018",
+    "value": "왕릉",
+    "description": "임금의 무덤."
+  },
+  {
+    "id": "rank_019",
+    "value": "왕명",
+    "description": "임금의 명령."
+  },
+  {
+    "id": "rank_020",
+    "value": "왕모래",
+    "description": "굵은 모래."
+  },
+  {
+    "id": "rank_021",
+    "value": "왕방울",
+    "description": "크기가 큰 방울."
+  },
+  {
+    "id": "rank_022",
+    "value": "왕비",
+    "description": "임금의 아내."
+  },
+  {
+    "id": "rank_023",
+    "value": "왕성",
+    "description": "기운이나 세력이 한창 활발함."
+  },
+  {
+    "id": "rank_024",
+    "value": "왕소금",
+    "description": "알갱이가 굵고 거친 소금."
+  },
+  {
+    "id": "rank_025",
+    "value": "왕실",
+    "description": "임금의 집안."
+  },
+  {
+    "id": "rank_026",
+    "value": "왕위",
+    "description": "임금의 자리나 지위."
+  },
+  {
+    "id": "rank_027",
+    "value": "왕정",
+    "description": "왕이 나라의 모든 일을 맡아서 하는 정치."
+  },
+  {
+    "id": "rank_028",
+    "value": "왕조",
+    "description": "같은 집안에서 난 왕들의 계열. 또는 그런 왕들이 다스리는 시대."
+  },
+  {
+    "id": "rank_029",
+    "value": "왕족",
+    "description": "임금과 같은 집안인 사람."
+  },
+  {
+    "id": "rank_030",
+    "value": "왕좌",
+    "description": "임금이 앉는 자리. 또는 임금의 지위."
+  },
+  {
+    "id": "rank_031",
+    "value": "왕진",
+    "description": "의사가 병원 밖의 환자가 있는 곳으로 직접 가서 진찰하고 치료함."
+  },
+  {
+    "id": "rank_032",
+    "value": "왕초",
+    "description": "(속된 말로) 거지나 불량배의 우두머리."
+  },
+  {
+    "id": "rank_033",
+    "value": "왕후",
+    "description": "임금의 아내."
+  },
+  {
+    "id": "rank_034",
+    "value": "왕건",
+    "description": "고려의 첫 번째 왕(877~943). 후삼국을 통일하여 고려를 세웠다."
+  },
+  {
+    "id": "rank_035",
+    "value": "왕고모부",
+    "description": "할아버지의 여자 형제의 남편."
+  },
+  {
+    "id": "rank_036",
+    "value": "왕골",
+    "description": "줄기가 질기고 강하여 돗자리, 방석 등을 만드는 데 쓰는 풀."
+  },
+  {
+    "id": "rank_037",
+    "value": "왕대비",
+    "description": "살아 있는, 이전 왕의 아내."
+  },
+  {
+    "id": "rank_038",
+    "value": "왕따",
+    "description": "밉거나 싫은 사람을 따로 떼어 멀리하거나 괴롭히는 일. 또는 그러한 따돌림을 당하는 사람."
+  },
+  {
+    "id": "rank_039",
+    "value": "왕세자",
+    "description": "다음 임금이 될, 임금의 아들."
+  },
+  {
+    "id": "rank_040",
+    "value": "왕세자빈",
+    "description": "왕세자의 아내."
+  },
+  {
+    "id": "rank_041",
+    "value": "왕손",
+    "description": "임금의 손자나 후손."
+  },
+  {
+    "id": "rank_042",
+    "value": "여왕",
+    "description": "여자인 왕."
+  },
+  {
+    "id": "rank_043",
+    "value": "이왕",
+    "description": "지금보다 이전."
+  },
+  {
+    "id": "rank_044",
+    "value": "국왕",
+    "description": "나라의 임금."
+  },
+  {
+    "id": "rank_045",
+    "value": "군왕",
+    "description": "한 나라의 왕."
+  },
+  {
+    "id": "rank_046",
+    "value": "기왕",
+    "description": "이미 지나간 때."
+  },
+  {
+    "id": "rank_047",
+    "value": "내왕",
+    "description": "사람들이 서로 오고 가고 함."
+  },
+  {
+    "id": "rank_048",
+    "value": "마왕",
+    "description": "악마의 우두머리."
+  },
+  {
+    "id": "rank_049",
+    "value": "발명왕",
+    "description": "발명을 아주 많이 한 사람."
+  },
+  {
+    "id": "rank_050",
+    "value": "신인왕",
+    "description": "프로 경기에서 그 시즌의 신인 선수들 중에 가장 뛰어난 선수. 또는 그 선수에게 주는 상."
+  },
+  {
+    "id": "rank_051",
+    "value": "우왕좌왕",
+    "description": "방향을 정하지 못하고 이쪽저쪽으로 왔다 갔다 함."
+  },
+  {
+    "id": "rank_052",
+    "value": "제왕",
+    "description": "황제와 국왕."
+  },
+  {
+    "id": "rank_053",
+    "value": "대왕",
+    "description": "(높이는 말로) 이전의 임금."
+  },
+  {
+    "id": "rank_054",
+    "value": "선대왕",
+    "description": "(높이는 말로) 죽은 그전의 왕."
+  },
+  {
+    "id": "rank_055",
+    "value": "선왕",
+    "description": "지금 임금의 바로 이전 임금. 또는 이전의 여러 임금."
+  },
+  {
+    "id": "rank_056",
+    "value": "수로왕",
+    "description": "가야를 세운 왕(?~199). 하늘에서 내려온 황금 알에서 태어났다고 하며 김해 김씨의 시조이다."
+  },
+  {
+    "id": "rank_057",
+    "value": "염라대왕",
+    "description": "불교에서, 죽은 사람이 살아 있을 때 한 일의 잘잘못을 심판하는 저승 세계의 왕."
+  },
+  {
+    "id": "rank_058",
+    "value": "온조왕",
+    "description": "백제의 첫 번째 왕(?~28). 고구려의 시조인 주몽의 아들로 남으로 내려와 백제를 세웠다."
+  },
+  {
+    "id": "rank_059",
+    "value": "용왕",
+    "description": "바다에 살며 물과 물속 생물을 다스린다고 하는 왕."
+  },
+  {
+    "id": "rank_060",
+    "value": "기왕지사",
+    "description": "이미 지나간 때의 일."
+  },
+  {
+    "id": "rank_061",
+    "value": "설왕설래",
+    "description": "서로 말을 주고받으며 누가 옳고 그른지 따짐."
+  },
+  {
+    "id": "rank_062",
+    "value": "여왕개미",
+    "description": "알을 낳을 수 있는 암컷 개미."
+  },
+  {
+    "id": "rank_063",
+    "value": "여왕벌",
+    "description": "알을 낳을 수 있는 암컷 벌."
+  },
+  {
+    "id": "rank_064",
+    "value": "이왕지사",
+    "description": "이미 지나간 일."
+  },
+  {
+    "id": "rank_065",
+    "value": "해왕성",
+    "description": "태양에서 여덟째로 가까운 행성."
+  },
+  {
+    "id": "rank_066",
+    "value": "대왕대비",
+    "description": "임금의 살아 있는 할머니."
+  },
+  {
+    "id": "rank_067",
+    "value": "조선왕조실록",
+    "description": "조선 시대 왕들의 재위 기간동안 일어난 역사적 사실을 기록한 책. 태조 때부터 철종 때까지 472년 동안의 일을 담고 있다."
+  },
+  {
+    "id": "rank_068",
+    "value": "귀족",
+    "description": "타고난 신분이나 사회적 계급이 높은 계층. 또는 그런 계층에 속한 사람."
+  },
+  {
+    "id": "rank_069",
+    "value": "기사",
+    "description": "직업적으로 자동차나 기계 등을 운전하는 사람."
+  },
+  {
+    "id": "rank_070",
+    "value": "기사문",
+    "description": "보고 들은 사실이나 정보를 객관적으로 전달하는 글."
+  },
+  {
+    "id": "rank_071",
+    "value": "기사화",
+    "description": "어떤 사건이나 사실이 신문, 방송, 잡지 등의 기사가 됨. 또는 그렇게 함."
+  },
+  {
+    "id": "rank_072",
+    "value": "기사도",
+    "description": "중세 유럽에서 기사들이 지켜야 했던 규범이나 행동 양식."
+  },
+  {
+    "id": "rank_073",
+    "value": "기사회생",
+    "description": "거의 죽을 뻔하다가 다시 살아남."
+  },
+  {
+    "id": "rank_074",
+    "value": "운전기사",
+    "description": "(높이는 말로) 운전사."
+  },
+  {
+    "id": "rank_075",
+    "value": "머리기사",
+    "description": "신문이나 잡지에서 가장 앞면에 싣는 중요한 기사."
+  },
+  {
+    "id": "rank_076",
+    "value": "속기사",
+    "description": "부호를 사용하여 남의 말을 빨리 받아 적는 일을 직업으로 하는 사람."
+  },
+  {
+    "id": "rank_077",
+    "value": "황제",
+    "description": "왕이나 제후를 거느리고 나라를 통치하는 임금."
+  },
+  {
+    "id": "rank_078",
+    "value": "공주",
+    "description": "왕과 왕비 사이에 태어난 딸."
+  },
+  {
+    "id": "rank_079",
+    "value": "공주병",
+    "description": "(속된 말로) 여자가 자기 자신이 공주처럼 예쁘고 고귀하다고 착각하는 일."
+  },
+  {
+    "id": "rank_080",
+    "value": "장군",
+    "description": "군대에서 최고의 지위를 가지고 군대를 거느리고 지휘하는 사람."
+  },
+  {
+    "id": "rank_081",
+    "value": "장군감",
+    "description": "장군이 될 만한 사람."
+  },
+  {
+    "id": "rank_082",
+    "value": "대갈장군",
+    "description": "(놀리는 말로) 머리가 큰 사람."
+  },
+  {
+    "id": "rank_083",
+    "value": "독불장군",
+    "description": "남의 의견을 무시하고 무슨 일이든 자기 생각대로 처리하는 사람."
+  },
+  {
+    "id": "rank_084",
+    "value": "마법사",
+    "description": "초자연적인 능력이 있어 신기한 일을 하는 기술을 가진 사람."
+  },
+  {
+    "id": "rank_085",
+    "value": "용병",
+    "description": "봉급을 주며 병사를 부려 씀. 또는 봉급을 주며 부려 쓰는 병사."
+  },
+  {
+    "id": "rank_086",
+    "value": "상인",
+    "description": "장사를 하는 사람."
+  },
+  {
+    "id": "rank_087",
+    "value": "소상인",
+    "description": "작은 규모로 장사를 하는 사람."
+  },
+  {
+    "id": "rank_088",
+    "value": "잡상인",
+    "description": "여기저기 돌아다니면서 자질구레한 물건을 파는 사람."
+  },
+  {
+    "id": "rank_089",
+    "value": "정상인",
+    "description": "몸과 정신에 아무 이상이 없는 사람."
+  },
+  {
+    "id": "rank_090",
+    "value": "성직자",
+    "description": "목사, 신부, 승려 등과 같이 종교적 직분을 맡은 사람."
+  },
+  {
+    "id": "rank_091",
+    "value": "사제",
+    "description": "공적인 일과 관계없이 개인이 만듦. 또는 그런 물건."
+  },
+  {
+    "id": "rank_092",
+    "value": "사제지간",
+    "description": "스승과 제자 사이."
+  },
+  {
+    "id": "rank_093",
+    "value": "지사제",
+    "description": "설사를 멈추게 하는 약."
+  },
+  {
+    "id": "rank_094",
+    "value": "영주",
+    "description": "한곳에서 오래 삶."
+  },
+  {
+    "id": "rank_095",
+    "value": "영주권",
+    "description": "자격을 갖춘 외국인에게 주는, 그 나라에서 살 수 있는 권리."
+  },
+  {
+    "id": "rank_096",
+    "value": "황후",
+    "description": "황제의 부인."
+  }
+]

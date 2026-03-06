@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* ─── 카테고리 카드 글로우 ─── */
+.card-glow-cyan    { box-shadow: 0 0 18px rgba(34,  211, 238, 0.35); }
+.card-glow-amber   { box-shadow: 0 0 18px rgba(251, 191,  36, 0.35); }
+.card-glow-purple  { box-shadow: 0 0 18px rgba(192, 132, 252, 0.35); }
+.card-glow-yellow  { box-shadow: 0 0 18px rgba(250, 204,  21, 0.35); }
+.card-glow-rose    { box-shadow: 0 0 18px rgba(251, 113, 133, 0.35); }
+.card-glow-blue    { box-shadow: 0 0 18px rgba(96,  165, 250, 0.35); }
+.card-glow-emerald { box-shadow: 0 0 18px rgba(52,  211, 153, 0.35); }
+
+/* ─── 홀로그램 시머 ─── */
+@keyframes holographic {
+  0%   { background-position: 0%   50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0%   50%; }
+}
+.card-holo {
+  background-image: linear-gradient(
+    -45deg,
+    rgba(255, 0,   128, 0.06) 0%,
+    rgba(0,  255, 255,  0.05) 25%,
+    rgba(255, 255,  0,  0.06) 50%,
+    rgba(128, 0,  255,  0.05) 75%,
+    rgba(255, 0,  128,  0.06) 100%
+  );
+  background-size: 400% 400%;
+  animation: holographic 5s ease infinite;
+}

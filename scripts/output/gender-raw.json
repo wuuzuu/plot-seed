@@ -1,0 +1,142 @@
+[
+  {
+    "id": "gender_001",
+    "value": "성별",
+    "description": "남자와 여자, 또는 수컷과 암컷의 구별."
+  },
+  {
+    "id": "gender_002",
+    "value": "여성",
+    "description": "어른이 되어 아이를 낳을 수 있는 여자."
+  },
+  {
+    "id": "gender_003",
+    "value": "여성미",
+    "description": "여성 특유의 체격이나 성격에서 나타나는 아름다움."
+  },
+  {
+    "id": "gender_004",
+    "value": "여성복",
+    "description": "여성이 주로 입는 옷."
+  },
+  {
+    "id": "gender_005",
+    "value": "여성적",
+    "description": "여성의 성질을 가진 것."
+  },
+  {
+    "id": "gender_006",
+    "value": "여성계",
+    "description": "여성들의 활동 분야."
+  },
+  {
+    "id": "gender_007",
+    "value": "여성지",
+    "description": "여성이 많이 읽도록 만든 잡지."
+  },
+  {
+    "id": "gender_008",
+    "value": "여성학",
+    "description": "여성의 입장에서 여성과 관계된 문제를 다루는 학문."
+  },
+  {
+    "id": "gender_009",
+    "value": "남성",
+    "description": "아기를 낳지 못하는 성, 또는 그런 성을 가진 어른이 된 사람."
+  },
+  {
+    "id": "gender_010",
+    "value": "남성미",
+    "description": "남성 특유의 체격이나 성격에서 나타나는 아름다움."
+  },
+  {
+    "id": "gender_011",
+    "value": "남성복",
+    "description": "남자 어른들이 입는 옷."
+  },
+  {
+    "id": "gender_012",
+    "value": "남성적",
+    "description": "남자의 성질을 가진 것."
+  },
+  {
+    "id": "gender_013",
+    "value": "소녀",
+    "description": "키나 몸집이 작은 여자아이."
+  },
+  {
+    "id": "gender_014",
+    "value": "소년",
+    "description": "아직 어른이 되지 않은 어린 남자아이."
+  },
+  {
+    "id": "gender_015",
+    "value": "소년기",
+    "description": "열두 살에서 스무 살까지의 소년, 소녀일 때의 시기."
+  },
+  {
+    "id": "gender_016",
+    "value": "소년원",
+    "description": "법적으로 죄를 지은 미성년자를 따로 보호하면서 바르게 교육시키는 시설."
+  },
+  {
+    "id": "gender_017",
+    "value": "청소년",
+    "description": "아직 성인이 되지 않은, 나이가 십 대 정도인 어린 사람."
+  },
+  {
+    "id": "gender_018",
+    "value": "미소년",
+    "description": "얼굴이 예쁜 소년."
+  },
+  {
+    "id": "gender_019",
+    "value": "유소년",
+    "description": "아직 어리고 성숙하지 않은 아이."
+  },
+  {
+    "id": "gender_020",
+    "value": "청소년기",
+    "description": "아동이 신체적 변화와 정체성의 혼란을 겪으며 성인이 되어 가는 도중의 시기."
+  },
+  {
+    "id": "gender_021",
+    "value": "청년",
+    "description": "육체적으로나 정신적으로 다 자란 젊은 사람."
+  },
+  {
+    "id": "gender_022",
+    "value": "청년기",
+    "description": "신체와 정신이 가장 왕성하게 발달한 20대 전후의 연령대."
+  },
+  {
+    "id": "gender_023",
+    "value": "청년층",
+    "description": "사회 구성원 가운데 청년기에 있는 사람들."
+  },
+  {
+    "id": "gender_024",
+    "value": "노인",
+    "description": "나이가 들어 늙은 사람."
+  },
+  {
+    "id": "gender_025",
+    "value": "노인장",
+    "description": "(높이는 말로) 나이가 들어 늙은 사람."
+  },
+  {
+    "id": "gender_026",
+    "value": "노인정",
+    "description": "노인들이 모여 쉴 수 있도록 마련한 집이나 방."
+  },
+  {
+    "id": "gender_027",
+    "value": "노인층",
+    "description": "사회 구성원 가운데 나이가 들어 늙은 사람들."
+  },
+  {
+    "id": "gender_028",
+    "value": "독거노인",
+    "description": "가족 없이 혼자 살아가는 노인."
+  }
+]
